@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>3 Lakes x Electric Diner — Venue Staff Brief</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; background: #f5f5f5; color: #111; font-size: 15px; }
+  .cover { background: #111; color: #fff; padding: 40px 20px 32px; text-align: center; }
+  .cover-eyebrow { font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: #888; margin-bottom: 10px; }
+  .cover-title { font-size: 28px; font-weight: 700; line-height: 1.15; margin-bottom: 4px; }
+  .cover-sub { font-size: 16px; color: #B8975A; font-weight: 500; margin-bottom: 20px; }
+  .cover-divider { width: 36px; height: 3px; background: #B8975A; margin: 0 auto 20px; border-radius: 2px; }
+  .cover-pills { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
+  .cover-pill { background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.15); border-radius: 20px; padding: 5px 14px; font-size: 12px; color: #ccc; }
+  .page { max-width: 680px; margin: 0 auto; padding: 16px; }
+  .section { background: #fff; border-radius: 12px; margin-bottom: 12px; overflow: hidden; box-shadow: 0 1px 3px rgba(0,0,0,0.06); }
+  .section-header { background: #111; color: #fff; padding: 12px 16px; display: flex; align-items: center; gap: 10px; cursor: pointer; user-select: none; }
+  .section-num { background: #B8975A; color: #fff; font-size: 11px; font-weight: 700; width: 22px; height: 22px; border-radius: 50%; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+  .section-title { font-size: 13px; font-weight: 600; letter-spacing: 0.05em; text-transform: uppercase; flex: 1; }
+  .section-arrow { font-size: 12px; color: #888; transition: transform 0.2s; }
+  .section-arrow.open { transform: rotate(180deg); }
+  .section-body { padding: 16px; display: none; }
+  .section-body.open { display: block; }
+  .info-grid { display: grid; gap: 1px; background: #eee; border-radius: 8px; overflow: hidden; margin-bottom: 12px; }
+  .info-row { display: grid; grid-template-columns: 38% 62%; background: #fff; }
+  .info-label { background: #f7f7f7; padding: 10px 12px; font-size: 13px; font-weight: 600; color: #333; border-right: 1px solid #eee; }
+  .info-value { padding: 10px 12px; font-size: 13px; color: #555; }
+  .table-wrap { overflow-x: auto; margin-bottom: 12px; border-radius: 8px; border: 1px solid #eee; }
+  table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  th { background: #222; color: #fff; padding: 10px 12px; text-align: left; font-size: 12px; font-weight: 600; letter-spacing: 0.04em; white-space: nowrap; }
+  td { padding: 10px 12px; border-bottom: 1px solid #f0f0f0; vertical-align: top; color: #444; }
+  tr:last-child td { border-bottom: none; }
+  tr:nth-child(even) td { background: #fafafa; }
+  .tag { display: inline-block; padding: 3px 9px; border-radius: 12px; font-size: 11px; font-weight: 600; white-space: nowrap; }
+  .tag-red { background: #fdecea; color: #8b0000; }
+  .tag-amber { background: #fef9e7; color: #6b3a1f; }
+  .tag-green { background: #d5f5e3; color: #1a5c2e; }
+  .tag-grey { background: #f0f0f0; color: #555; }
+  .alert { border-radius: 8px; padding: 12px 14px; margin-bottom: 10px; font-size: 13px; font-weight: 600; display: flex; gap: 8px; align-items: flex-start; }
+  .alert-red { background: #fdecea; color: #8b0000; border-left: 4px solid #c0392b; }
+  .alert-amber { background: #fef9e7; color: #6b3a1f; border-left: 4px solid #e67e22; }
+  .recipe-card { background: #f9f9f9; border: 1px solid #eee; border-radius: 8px; padding: 14px; margin-bottom: 10px; }
+  .recipe-title { font-size: 14px; font-weight: 700; color: #111; margin-bottom: 8px; }
+  .recipe-step { font-size: 13px; color: #555; margin-bottom: 4px; display: flex; gap: 8px; }
+  .recipe-dot { color: #B8975A; font-weight: 700; flex-shrink: 0; }
+  .note { font-size: 12px; color: #888; font-style: italic; margin-top: 8px; }
+  .bold { font-weight: 600; color: #111; }
+  h3 { font-size: 14px; font-weight: 700; color: #111; margin-bottom: 10px; margin-top: 4px; }
+  .footer { text-align: center; padding: 24px 16px; font-size: 12px; color: #aaa; }
+</style>
+</head>
+<body>
+
+<div class="cover">
+  <div class="cover-eyebrow">Venue Staff Brief</div>
+  <div class="cover-title">3 Lakes Spirit Co.</div>
+  <div class="cover-sub">Let's Get Electric — May 14, 2026</div>
+  <div class="cover-divider"></div>
+  <div class="cover-pills">
+    <span class="cover-pill">Electric Diner, Hamilton</span>
+    <span class="cover-pill">2:00 – 5:00 PM</span>
+    <span class="cover-pill">~28 Guests</span>
+    <span class="cover-pill">Standing Event</span>
+  </div>
+</div>
+
+<div class="page">
+
+  <!-- OVERVIEW -->
+  <div class="section">
+    <div class="section-header" onclick="toggle(this)">
+      <div class="section-num">1</div>
+      <div class="section-title">Event Overview</div>
+      <div class="section-arrow open">▼</div>
+    </div>
+    <div class="section-body open">
+      <div class="info-grid">
+        <div class="info-row"><div class="info-label">Event</div><div class="info-value">3 Lakes Spirit Co. x Electric Diner</div></div>
+        <div class="info-row"><div class="info-label">Date</div><div class="info-value"><span class="bold">Thursday, May 14, 2026</span></div></div>
+        <div class="info-row"><div class="info-label">Time</div><div class="info-value"><span class="bold">2:00 PM – 5:00 PM</span></div></div>
+        <div class="info-row"><div class="info-label">Format</div><div class="info-value">Standing — NOT seated. Pass-around appetizers + cocktail service</div></div>
+        <div class="info-row"><div class="info-label">Guest Count</div><div class="info-value">~28 guests (creators + team)</div></div>
+        <div class="info-row"><div class="info-label">Event Lead</div><div class="info-value">Natali El-Ayoubi — <span class="bold">437-427-4791</span></div></div>
+        <div class="info-row"><div class="info-label">Venue Contact</div><div class="info-value">Jamie Ewing — <span class="bold">416.705.6861</span></div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TIMELINE -->
+  <div class="section">
+    <div class="section-header" onclick="toggle(this)">
+      <div class="section-num">2</div>
+      <div class="section-title">Service Timeline</div>
+      <div class="section-arrow open">▼</div>
+    </div>
+    <div class="section-body open">
+      <div class="table-wrap">
+        <table>
+          <tr><th>Time</th><th>Service</th><th>Notes</th></tr>
+          <tr><td class="bold">2:00 PM</td><td>Doors open</td><td>Begin drink service immediately — cans + cocktails</td></tr>
+          <tr><td class="bold">2:30 PM</td><td>Food begins</td><td>Start pass-around appetizers</td></tr>
+          <tr><td class="bold">3:00–3:45</td><td>Continue pass-arounds</td><td>Keep trays moving, ensure all guests are served</td></tr>
+          <tr><td class="bold">3:45 PM</td><td>Slow food service</td><td>Guests moving to 360 booth and bloom bar</td></tr>
+          <tr><td class="bold">4:30 PM</td><td>Final drinks round</td><td>Last cocktails + cans. Light clearing begins.</td></tr>
+          <tr><td class="bold">5:00 PM</td><td>Service ends</td><td>Guests wrapping up</td></tr>
+          <tr><td class="bold">5:15 PM</td><td>Event ends</td><td>All guests departing. Full tidy begins.</td></tr>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOD -->
+  <div class="section">
+    <div class="section-header" onclick="toggle(this)">
+      <div class="section-num">3</div>
+      <div class="section-title">Food — Pass Around Quantities</div>
+      <div class="section-arrow open">▼</div>
+    </div>
+    <div class="section-body open">
+      <p class="note" style="margin-bottom:12px;">28 guests · Standing event · 8–10 pieces per person</p>
+      <div class="table-wrap">
+        <table>
+          <tr><th>Menu Item</th><th>Qty</th><th>Dietary</th></tr>
+          <tr><td class="bold">Chicken & Waffle Bites</td><td>55</td><td><span class="tag tag-grey">Not GF · Not veg</span></td></tr>
+          <tr><td class="bold">Cheeseburger Sliders</td><td>45</td><td><span class="tag tag-grey">Not GF · Not veg</span></td></tr>
+          <tr><td class="bold">Polenta Bites</td><td>55</td><td><span class="tag tag-green">✅ Vegetarian</span></td></tr>
+          <tr><td class="bold">Cauliflower Croquettes</td><td>50</td><td><span class="tag tag-green">✅ Vegan</span></td></tr>
+          <tr><td class="bold">Deep Fried Bocconcini</td><td>50</td><td><span class="tag tag-green">✅ Vegetarian</span></td></tr>
+          <tr><td class="bold">Frites & Dip</td><td>4 large</td><td><span class="tag tag-amber">Check GF fryer</span></td></tr>
+        </table>
+      </div>
+      <div class="alert alert-amber">⚠️ NO fish, seafood or olives on ANY pass-around trays — guest allergy on site</div>
+    </div>
+  </div>
+
+  <!-- DIETARY -->
+  <div class="section">
+    <div class="section-header" onclick="toggle(this)">
+      <div class="section-num">4</div>
+      <div class="section-title">Dietary Requirements</div>
+      <div class="section-arrow open">▼</div>
+    </div>
+    <div class="section-body open">
+      <div class="alert alert-red">⚠️ CRITICAL — Natali will identify gluten free guests on arrival. Dedicated GF plates required.</div>
+      <div class="table-wrap">
+        <table>
+          <tr><th>Guest(s)</th><th>Restriction</th><th>Action</th></tr>
+          <tr>
+            <td class="bold">Katerina + Ryan<br>(2 guests)</td>
+            <td><span class="tag tag-red">GLUTEN FREE</span></td>
+            <td>Dedicated GF plate — Polenta Bites + Frites if GF fryer. Natali identifies on arrival.</td>
+          </tr>
+          <tr>
+            <td class="bold">Maria + plus one<br>(2 guests)</td>
+            <td><span class="tag tag-red">GF + Non-alcoholic</span></td>
+            <td>Same GF plate. Mocktail available throughout.</td>
+          </tr>
+          <tr>
+            <td class="bold">Mohpreet + Himani<br>(2 guests)</td>
+            <td><span class="tag tag-red">VEGETARIAN</span></td>
+            <td>Eggs ok. Serve Polenta, Cauliflower, Bocconcini, Frites only. No meat.</td>
+          </tr>
+          <tr>
+            <td class="bold">Olivia<br>(1 guest)</td>
+            <td><span class="tag tag-amber">No fish/seafood/olives</span></td>
+            <td>Avoid these items completely on her pass-arounds.</td>
+          </tr>
+          <tr>
+            <td class="bold">Margarita + Elena<br>(2 guests)</td>
+            <td><span class="tag tag-amber">Non-alcoholic preferred</span></td>
+            <td>Ensure non-alcoholic options clearly available and offered.</td>
+          </tr>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <!-- COCKTAILS -->
+  <div class="section">
+    <div class="section-header" onclick="toggle(this)">
+      <div class="section-num">5</div>
+      <div class="section-title">Cocktail Ingredients — 50 Total</div>
+      <div class="section-arrow">▼</div>
+    </div>
+    <div class="section-body">
+      <h3>The Lakes is Collins — 25 servings</h3>
+      <div class="table-wrap">
+        <table>
+          <tr><th>Ingredient</th><th>Per cocktail</th><th>Total needed</th></tr>
+          <tr><td>Fresh mint leaves</td><td>8 leaves</td><td>200 leaves (~4 bunches)</td></tr>
+          <tr><td>Blood Orange Juice</td><td>1 oz</td><td>750ml (2 bottles)</td></tr>
+          <tr><td>Lemon juice</td><td>1 oz</td><td>750ml (~18 lemons or 2 bottles)</td></tr>
+          <tr><td>Ginger Syrup</td><td>1 oz</td><td>750ml (2 bottles)</td></tr>
+          <tr><td class="bold">3 Lakes Blood Orange Gin</td><td>2 oz</td><td><span class="tag tag-green">1.5L (2 x 750ml)</span></td></tr>
+          <tr><td>Soda water</td><td>Top up</td><td>2.5L (3 x 1L bottles)</td></tr>
+        </table>
+      </div>
+      <h3 style="margin-top:16px;">Basil the Cucumber — 25 servings</h3>
+      <div class="table-wrap">
+        <table>
+          <tr><th>Ingredient</th><th>Per cocktail</th><th>Total needed</th></tr>
+          <tr><td>Cucumber slices</td><td>4 slices</td><td>100 slices (~4 cucumbers)</td></tr>
+          <tr><td>Fresh basil leaves</td><td>4 leaves</td><td>100 leaves (~3 bunches)</td></tr>
+          <tr><td>Grapefruit juice</td><td>¾ oz</td><td>550ml (1 bottle)</td></tr>
+          <tr><td>Simple Syrup</td><td>¾ oz</td><td>550ml (1 large bottle)</td></tr>
+          <tr><td>Lemon juice</td><td>¾ oz</td><td>550ml (~12 lemons or 1 bottle)</td></tr>
+          <tr><td class="bold">3 Lakes Blood Orange Gin</td><td>2 oz</td><td><span class="tag tag-green">1.5L (2 x 750ml)</span></td></tr>
+          <tr><td>Soda water</td><td>Top up</td><td>2.5L (3 x 1L bottles)</td></tr>
+        </table>
+      </div>
+      <p class="note">Total gin needed: 4 x 750ml bottles. Buy 5 to be safe.</p>
+    </div>
+  </div>
+
+  <!-- RECIPES -->
+  <div class="section">
+    <div class="section-header" onclick="toggle(this)">
+      <div class="section-num">6</div>
+      <div class="section-title">Cocktail Recipes for Bar Staff</div>
+      <div class="section-arrow">▼</div>
+    </div>
+    <div class="section-body">
+      <div class="recipe-card">
+        <div class="recipe-title">🍹 The Lakes is Collins</div>
+        <div class="recipe-step"><span class="recipe-dot">·</span> 8 fresh mint leaves</div>
+        <div class="recipe-step"><span class="recipe-dot">·</span> 1 oz blood orange juice</div>
+        <div class="recipe-step"><span class="recipe-dot">·</span> 1 oz lemon juice</div>
+        <div class="recipe-step"><span class="recipe-dot">·</span> 1 oz ginger syrup</div>
+        <div class="recipe-step"><span class="recipe-dot">·</span> 2 oz 3 Lakes Blood Orange Gin</div>
+        <div class="recipe-step"><span class="recipe-dot">·</span> Top with soda</div>
+      </div>
+      <div class="recipe-card">
+        <div class="recipe-title">🥒 Basil the Cucumber</div>
+        <div class="recipe-step"><span class="recipe-dot">·</span> 4 slices of cucumber</div>
+        <div class="recipe-step"><span class="recipe-dot">·</span> 4 basil leaves</div>
+        <div class="recipe-step"><span class="recipe-dot">·</span> ¾ oz grapefruit juice</div>
+        <div class="recipe-step"><span class="recipe-dot">·</span> ¾ oz simple syrup</div>
+        <div class="recipe-step"><span class="recipe-dot">·</span> ¾ oz lemon juice</div>
+        <div class="recipe-step"><span class="recipe-dot">·</span> 2 oz 3 Lakes Blood Orange Gin</div>
+        <div class="recipe-step"><span class="recipe-dot">·</span> Top with soda</div>
+      </div>
+      <div class="recipe-card" style="background:#fff8f0; border-color:#e8c98a;">
+        <div class="recipe-title">🫧 Mocktail Version (non-alcoholic guests)</div>
+        <div class="recipe-step"><span class="recipe-dot">·</span> Skip the gin entirely</div>
+        <div class="recipe-step"><span class="recipe-dot">·</span> Add extra soda water</div>
+        <div class="recipe-step"><span class="recipe-dot">·</span> Add elderflower cordial if available</div>
+        <div class="recipe-step"><span class="recipe-dot">·</span> Same garnish and glass</div>
+      </div>
+      <p class="note">3 shakers confirmed with Jamie ✅</p>
+    </div>
+  </div>
+
+  <!-- DRINK STATION -->
+  <div class="section">
+    <div class="section-header" onclick="toggle(this)">
+      <div class="section-num">7</div>
+      <div class="section-title">Drink Station</div>
+      <div class="section-arrow">▼</div>
+    </div>
+    <div class="section-body">
+      <div class="info-grid">
+        <div class="info-row"><div class="info-label">Main drink</div><div class="info-value">3 Lakes Blue Raspberry Vodka Lemonade cans — flowing all afternoon</div></div>
+        <div class="info-row"><div class="info-label">Ice buckets</div><div class="info-value">Keep fully stocked throughout the event</div></div>
+        <div class="info-row"><div class="info-label">Non-alcoholic</div><div class="info-value">Must be clearly visible and offered — at least 4 guests need this</div></div>
+        <div class="info-row"><div class="info-label">Cocktails</div><div class="info-value">Both cocktails served alongside cans throughout 2:00–5:00 PM</div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- EQUIPMENT -->
+  <div class="section">
+    <div class="section-header" onclick="toggle(this)">
+      <div class="section-num">8</div>
+      <div class="section-title">Equipment Confirmed</div>
+      <div class="section-arrow">▼</div>
+    </div>
+    <div class="section-body">
+      <div class="info-grid">
+        <div class="info-row"><div class="info-label">Foldable table</div><div class="info-value"><span class="tag tag-green">✅ Confirmed</span></div></div>
+        <div class="info-row"><div class="info-label">Shakers + bar tools</div><div class="info-value"><span class="tag tag-green">✅ 3 shakers confirmed</span></div></div>
+        <div class="info-row"><div class="info-label">Tables</div><div class="info-value"><span class="tag tag-green">✅ Removable for standing space</span></div></div>
+        <div class="info-row"><div class="info-label">Table size</div><div class="info-value">30" x 24"</div></div>
+        <div class="info-row"><div class="info-label">Bar length</div><div class="info-value">11.5 ft</div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CONTACTS -->
+  <div class="section">
+    <div class="section-header" onclick="toggle(this)">
+      <div class="section-num">9</div>
+      <div class="section-title">Key Contacts</div>
+      <div class="section-arrow open">▼</div>
+    </div>
+    <div class="section-body open">
+      <div class="info-grid">
+        <div class="info-row"><div class="info-label">Natali (Event Lead)</div><div class="info-value"><a href="tel:4374274791" style="color:#B8975A; font-weight:600;">437-427-4791</a></div></div>
+        <div class="info-row"><div class="info-label">Jamie (Venue)</div><div class="info-value"><a href="tel:4167056861" style="color:#B8975A; font-weight:600;">416.705.6861</a></div></div>
+        <div class="info-row"><div class="info-label">Gabrielle (3 Lakes)</div><div class="info-value">gabrielle@distillerie3lacs.ca</div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CRITICAL FLAGS -->
+  <div class="section">
+    <div class="section-header" onclick="toggle(this)" style="background:#8b0000;">
+      <div class="section-num" style="background:#fff; color:#8b0000;">!</div>
+      <div class="section-title">Critical Flags — Read First</div>
+      <div class="section-arrow open">▼</div>
+    </div>
+    <div class="section-body open">
+      <div class="alert alert-red">⚠️ GLUTEN FREE — Katerina + Ryan + Maria + plus one (4 guests). Natali identifies on arrival. Dedicated GF plates required.</div>
+      <div class="alert alert-red">⚠️ VEGETARIAN — Mohpreet + Himani (2 guests). Plant-based items only — Polenta, Cauliflower, Bocconcini, Frites.</div>
+      <div class="alert alert-amber">⚠️ NO fish, seafood or olives on any pass-around trays — guest allergy.</div>
+      <div class="alert alert-amber">⚠️ NON-ALCOHOLIC — at least 4 guests need this. Mocktails + non-alcoholic options clearly available.</div>
+      <div class="alert alert-amber">⚠️ STANDING EVENT — no seated service. Keep trays moving throughout the space.</div>
+    </div>
+  </div>
+
+  <div class="footer">
+    Blitz Marketing · natali@blitzmarketing.co · 437-427-4791<br>
+    May 14, 2026 · Confidential
+  </div>
+
+</div>
+
+<script>
+function toggle(header) {
+  const body = header.nextElementSibling;
+  const arrow = header.querySelector('.section-arrow');
+  body.classList.toggle('open');
+  arrow.classList.toggle('open');
+}
+</script>
+
+</body>
+</html>
